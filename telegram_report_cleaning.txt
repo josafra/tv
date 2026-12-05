@@ -1,19 +1,19 @@
 🧹 REPORTE IPTV - LIMPIEZA LOCAL
 ━━━━━━━━━━━━━━━━━━━━━
 
-🕐 04/12/2026 12:38
+🕐 05/12/2026 05:46
 
 🔍 VERIFICACIÓN DE CANALES
 • Total archivos: 26
-• Canales verificados: 2159
-• 🔴 6 canales eliminados (muertos)
-• ✅ 2153 canales vivos
+• Canales verificados: 2167
+• 🔴 5 canales eliminados (muertos)
+• ✅ 2162 canales vivos
 
 📋 CANALES ELIMINADOS POR LISTA
-🔴 espana.m3u: -1 canales (209 vivos)
-🔴 musica.m3u: -2 canales (528 vivos)
-🔴 republicadominicana.m3u: -2 canales (201 vivos)
-🔴 uruguay.m3u: -1 canales (26 vivos)
+🔴 Argentina.m3u: -1 canales (139 vivos)
+🔴 espana.m3u: -1 canales (206 vivos)
+🔴 musica.m3u: -2 canales (532 vivos)
+🔴 puertorico.m3u: -1 canales (22 vivos)
 
 ✅ 22 listas sin canales muertos
 
