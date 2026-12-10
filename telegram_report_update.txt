@@ -1,23 +1,23 @@
 📺 REPORTE IPTV - ACTUALIZACIÓN
 ━━━━━━━━━━━━━━━━━━━━━
 
-🕐 09/12/2026 09:13
+🕐 10/12/2026 02:13
 
 📊 RESUMEN GENERAL
-• Total canales: 2138
-• 🔴 -39 canales caídos
+• Total canales: 2200
+• 🟢 +62 nuevos canales
 
 📋 DETALLES POR LISTA
-🔴 Argentina.m3u: 136 (-5)
-🔴 bolivia.m3u: 76 (-11)
-🔴 chile.m3u: 165 (-2)
-🔴 colombia.m3u: 112 (-4)
-🔴 costarica.m3u: 43 (-2)
-🟢 ecuador.m3u: 79 (+12)
-🔴 elsalvador.m3u: 19 (-2)
-🔴 espana.m3u: 227 (-1)
-🔴 guatemala.m3u: 32 (-1)
-🔴 honduras.m3u: 42 (-1)
+🟢 bolivia.m3u: 86 (+10)
+🟢 chile.m3u: 170 (+5)
+🟢 cine.m3u: 27 (+1)
+🟢 colombia.m3u: 127 (+15)
+🟢 costarica.m3u: 45 (+2)
+🟢 ecuador.m3u: 81 (+2)
+🟢 elsalvador.m3u: 21 (+2)
+🟢 espana.m3u: 232 (+5)
+🟢 guatemala.m3u: 34 (+2)
+🟢 honduras.m3u: 45 (+3)
 ... y 7 más con cambios
 
 ⚪ 6 listas sin cambios
