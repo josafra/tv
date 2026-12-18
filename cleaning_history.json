@@ -1,68 +1,93 @@
 {
-    "republicadominicana.m3u": {
-        "before": 213,
-        "after": 213,
-        "removed": 0
-    },
-    "puertorico.m3u": {
-        "before": 22,
-        "after": 22,
-        "removed": 0
-    },
-    "elsalvador.m3u": {
-        "before": 21,
-        "after": 21,
-        "removed": 0
-    },
-    "paraguay.m3u": {
-        "before": 65,
-        "after": 65,
-        "removed": 0
-    },
-    "honduras.m3u": {
-        "before": 47,
-        "after": 47,
+    "photocall_canales.m3u": {
+        "before": 0,
+        "after": 0,
         "removed": 0
     },
     "cine.m3u": {
-        "before": 29,
-        "after": 29,
+        "before": 26,
+        "after": 26,
+        "removed": 0
+    },
+    "colombia.m3u": {
+        "before": 130,
+        "after": 128,
+        "removed": 2
+    },
+    "peru.m3u": {
+        "before": 165,
+        "after": 165,
+        "removed": 0
+    },
+    "musica.m3u": {
+        "before": 542,
+        "after": 540,
+        "removed": 2
+    },
+    "nicaragua.m3u": {
+        "before": 5,
+        "after": 5,
+        "removed": 0
+    },
+    "costarica.m3u": {
+        "before": 48,
+        "after": 48,
         "removed": 0
     },
     "mexico.m3u": {
-        "before": 103,
-        "after": 103,
+        "before": 106,
+        "after": 106,
         "removed": 0
     },
-    "mexico3.m3u": {
-        "before": 25,
-        "after": 25,
+    "venezuela.m3u": {
+        "before": 75,
+        "after": 75,
         "removed": 0
     },
-    "espana.m3u": {
-        "before": 232,
-        "after": 231,
+    "paraguay.m3u": {
+        "before": 54,
+        "after": 53,
         "removed": 1
-    },
-    "colombia.m3u": {
-        "before": 129,
-        "after": 129,
-        "removed": 0
     },
     "mexico2.m3u": {
         "before": 25,
         "after": 25,
         "removed": 0
     },
-    "musica.m3u": {
-        "before": 540,
-        "after": 539,
+    "ecuador.m3u": {
+        "before": 88,
+        "after": 88,
+        "removed": 0
+    },
+    "puertorico.m3u": {
+        "before": 21,
+        "after": 21,
+        "removed": 0
+    },
+    "honduras.m3u": {
+        "before": 46,
+        "after": 45,
         "removed": 1
     },
-    "venezuela.m3u": {
-        "before": 72,
-        "after": 72,
+    "espana.m3u": {
+        "before": 239,
+        "after": 238,
+        "removed": 1
+    },
+    "republicadominicana.m3u": {
+        "before": 218,
+        "after": 217,
+        "removed": 1
+    },
+    "panama.m3u": {
+        "before": 22,
+        "after": 22,
         "removed": 0
+    },
+    "chile.m3u": {
+        "before": 170,
+        "after": 169,
+        "removed": 1
     },
     "cuba.m3u": {
         "before": 3,
@@ -70,63 +95,38 @@
         "removed": 0
     },
     "guatemala.m3u": {
-        "before": 35,
-        "after": 35,
+        "before": 36,
+        "after": 36,
         "removed": 0
-    },
-    "costarica.m3u": {
-        "before": 47,
-        "after": 47,
-        "removed": 0
-    },
-    "Argentina.m3u": {
-        "before": 134,
-        "after": 133,
-        "removed": 1
     },
     "religion.m3u": {
         "before": 0,
         "after": 0,
         "removed": 0
     },
-    "photocall_canales.m3u": {
-        "before": 0,
-        "after": 0,
-        "removed": 0
-    },
-    "panama.m3u": {
-        "before": 22,
-        "after": 22,
-        "removed": 0
-    },
     "uruguay.m3u": {
-        "before": 30,
-        "after": 30,
+        "before": 32,
+        "after": 32,
         "removed": 0
     },
-    "ecuador.m3u": {
-        "before": 84,
-        "after": 84,
+    "mexico3.m3u": {
+        "before": 25,
+        "after": 25,
         "removed": 0
     },
-    "chile.m3u": {
-        "before": 168,
-        "after": 167,
-        "removed": 1
+    "elsalvador.m3u": {
+        "before": 23,
+        "after": 23,
+        "removed": 0
     },
     "bolivia.m3u": {
-        "before": 85,
-        "after": 85,
+        "before": 87,
+        "after": 87,
         "removed": 0
     },
-    "nicaragua.m3u": {
-        "before": 5,
-        "after": 5,
-        "removed": 0
-    },
-    "peru.m3u": {
-        "before": 154,
-        "after": 154,
+    "Argentina.m3u": {
+        "before": 132,
+        "after": 132,
         "removed": 0
     }
 }
