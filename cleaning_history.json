@@ -6,22 +6,22 @@
     },
     "cine.m3u": {
         "before": 27,
-        "after": 26,
-        "removed": 1
+        "after": 27,
+        "removed": 0
     },
     "colombia.m3u": {
-        "before": 119,
-        "after": 116,
-        "removed": 3
+        "before": 132,
+        "after": 132,
+        "removed": 0
     },
     "peru.m3u": {
-        "before": 128,
-        "after": 127,
+        "before": 162,
+        "after": 161,
         "removed": 1
     },
     "musica.m3u": {
-        "before": 539,
-        "after": 538,
+        "before": 536,
+        "after": 535,
         "removed": 1
     },
     "nicaragua.m3u": {
@@ -40,13 +40,13 @@
         "removed": 1
     },
     "venezuela.m3u": {
-        "before": 64,
-        "after": 64,
-        "removed": 0
+        "before": 73,
+        "after": 72,
+        "removed": 1
     },
     "paraguay.m3u": {
-        "before": 54,
-        "after": 54,
+        "before": 63,
+        "after": 63,
         "removed": 0
     },
     "mexico2.m3u": {
@@ -55,9 +55,9 @@
         "removed": 0
     },
     "ecuador.m3u": {
-        "before": 74,
-        "after": 73,
-        "removed": 1
+        "before": 84,
+        "after": 84,
+        "removed": 0
     },
     "puertorico.m3u": {
         "before": 22,
@@ -65,29 +65,29 @@
         "removed": 0
     },
     "honduras.m3u": {
-        "before": 46,
-        "after": 46,
+        "before": 47,
+        "after": 47,
         "removed": 0
     },
     "espana.m3u": {
-        "before": 228,
-        "after": 228,
-        "removed": 0
+        "before": 197,
+        "after": 193,
+        "removed": 4
     },
     "republicadominicana.m3u": {
-        "before": 215,
-        "after": 214,
-        "removed": 1
+        "before": 224,
+        "after": 221,
+        "removed": 3
     },
     "panama.m3u": {
-        "before": 17,
-        "after": 17,
+        "before": 21,
+        "after": 21,
         "removed": 0
     },
     "chile.m3u": {
-        "before": 163,
-        "after": 161,
-        "removed": 2
+        "before": 170,
+        "after": 170,
+        "removed": 0
     },
     "cuba.m3u": {
         "before": 3,
@@ -105,8 +105,8 @@
         "removed": 0
     },
     "uruguay.m3u": {
-        "before": 29,
-        "after": 29,
+        "before": 35,
+        "after": 35,
         "removed": 0
     },
     "mexico3.m3u": {
@@ -115,18 +115,18 @@
         "removed": 0
     },
     "elsalvador.m3u": {
-        "before": 22,
-        "after": 22,
+        "before": 21,
+        "after": 21,
         "removed": 0
     },
     "bolivia.m3u": {
-        "before": 73,
-        "after": 72,
-        "removed": 1
+        "before": 86,
+        "after": 86,
+        "removed": 0
     },
     "Argentina.m3u": {
-        "before": 137,
+        "before": 135,
         "after": 135,
-        "removed": 2
+        "removed": 0
     }
 }
